@@ -1,0 +1,2 @@
+When XUnity Auto Translator and BepinEX or MelonLoader supports IL2CPP on Linux, I will update further instructions.  
+Currently, WhiteClothes works on Linux just fine without the Translation hack using Proton Experimental, but with the Translation Hack, it currently doesn't work at all.
