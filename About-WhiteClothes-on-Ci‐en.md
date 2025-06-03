@@ -8,7 +8,7 @@ I am developing a Kemono RPG titled "WhiteClothes."
 Hello, I'm Mokumu, a client engineer by trade.  
 I love cute characters and grilled meat.  
 # About WhiteClothes  
-A game where large, adorable creatures take center stage!  
+A game where large, adorable Kemono take center stage!  
 ![image-800-Team](https://github.com/user-attachments/assets/f52734a0-fcd5-46fb-aa5b-974f8df73723)  
 This is a challenging Kemono RPG in the vein of Romancing SaGa, featuring elements like "flash effects" and formation-based game-play.  
 If you're drawn to such mechanics, this might be up your alley.  
