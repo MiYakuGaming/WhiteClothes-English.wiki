@@ -12,12 +12,12 @@ A game where large, adorable Kemono take center stage!
 ![image-800-Team](https://github.com/user-attachments/assets/f52734a0-fcd5-46fb-aa5b-974f8df73723)  
 This is a challenging Kemono RPG in the vein of Romancing SaGa, featuring elements like "flash effects" and formation-based game-play.  
 If you're drawn to such mechanics, this might be up your alley.  
-# Currently working on:  
+# Development Images:  
 ![image-800](https://github.com/user-attachments/assets/5e11bf8b-1bd7-447d-92fa-b771b7aaacd3)
 ![image-800-1](https://github.com/user-attachments/assets/9417a5a6-9fc8-487c-bcae-a12435d671a7)
 ![image-800-2](https://github.com/user-attachments/assets/551ae87a-3929-448d-8457-84e54320a4b1)
 ![image-800-3](https://github.com/user-attachments/assets/42b3c749-0f0e-4b4f-a43b-81c72e047a47)
-![image-800-4](https://github.com/user-attachments/assets/06cff355-d7f9-47eb-8b95-0a0b45ea703a)
+![image-800-4](https://github.com/user-attachments/assets/06cff355-d7f9-47eb-8b95-0a0b45ea703a)  
 Continuation of story from demo version  
 Implementation of new features  
 Enhancements and improvements to UI elements  
