@@ -1,4 +1,4 @@
-**Version 1.0.5 Update Notes**  
+# **Version 1.0.5 Update Notes**  
 
 **Feature Implementation**  
 Added Steam Cloud Save functionality for saving/loading progress.  
@@ -28,7 +28,7 @@ Fixed typos and formatting errors throughout the game.
 ***
 
 
-**v1.0.3 Update Content**  
+# **v1.0.3 Update Content**  
 
 **Feature Implementation**  
 Added an option to toggle VSync on/off in settings (Try it if screen tearing is noticeable).  
@@ -49,7 +49,7 @@ Fixed typos and grammar errors.
 ***
 
 
-**v1.0.2 Update Content**  
+# **v1.0.2 Update Content**  
 
 **Adjustments**  
 When all enemies are defeated, damage from poison is no longer applied.  
