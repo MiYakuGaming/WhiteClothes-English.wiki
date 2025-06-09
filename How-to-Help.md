@@ -15,6 +15,9 @@ Help with proper Unity Game Hacking to go beyond XAuto Translator for Unity for 
 Currently, this is just using a plugin and I am only skilled in Translation.  
 # English Writing
 Offer better English Writing for Translations than mine, I am not a good writer and I am using AI to help me write.  
+# Translate Images
+You can use Stable Diffusion locally or online to create a Translated image file found by the Translation plugin hack.  
+Basically, Stable Diffusion can do in-painting and other things to re-create the original with English.  
 # Donate to MiYaku Gaming
 Donate to speed up my Translation efforts so I can focus on Translation full-time:  
 https://ko-fi.com/miyakut  
