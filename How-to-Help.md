@@ -1,11 +1,23 @@
-**If you want to help this Translation succeed, here's a few ways you can help me out:**  
-Spread the word everywhere where applicable and tell your friends, it helps get the word out.  
-Play WhiteClothes and find issues with the Translation Hack itself as it becomes more mature, that helps me with fixing problems.  
-Play WhiteClothes and use the Translation Plugin on Steam to find new Japanese lines with Machine Translated English that I haven't found yet, English Machine Generated Translations will be re-written by me.  
-You can use search on a text editor to see if a line is already in my text file.  
-I will also update the text file with new lines found by you.  
-Organize lines in the text files and create new text files to easily find lines.  
-Help with proper Unity Game Hacking to go beyond XAuto Translator for Unity.  
-Offer better English Writing for Translations than mine.  
-Donate to speed up Translation efforts so I can focus on Translation only:  
+# If you want to help this Translation succeed, here's several ways you can help out:
+# Spread the Word
+Let others be aware of this Translation project everywhere where applicable and tell your friends, it helps get the word out.  
+# Play WhiteClothes
+Find issues with the Translation Hack itself as it becomes more mature, that helps me with fixing problems.  
+# Generate new Lines
+Find new Japanese lines, the Machine Translated English is automatically done by the plugin, find lines that I haven't found yet and issue a pull request for it.  
+English Machine Generated Translations will be re-written by me.  
+Use my text files and you can use search on a text editor to see if a line is already in my text file to ensure you aren't wasting time on previously generated lines.  
+I will also update the text file with new lines found by you, just issue a new pull request for them.  
+# Organize Lines
+In the text files, organize lines and files by category to easily identify them and create new text files for categories not created yet.  
+# Hacking
+Help with proper Unity Game Hacking to go beyond XAuto Translator for Unity for an actual patch.  
+Currently, this is just using a plugin and I am only skilled in Translation.  
+# English Writing
+Offer better English Writing for Translations than mine, I am not a good writer and I am using AI to help me write.  
+# Donate to MiYaku Gaming
+Donate to speed up my Translation efforts so I can focus on Translation full-time:  
 https://ko-fi.com/miyakut  
+# Regarding Mokomu
+MokomuGame, developer of WhiteClothes, is supportive of this Translation effort and has a desire to see their game in English.  
+I have personally messaged Mokomu on X in Japanese and there is an ambition to Translate this game to English.
